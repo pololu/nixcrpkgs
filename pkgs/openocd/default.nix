@@ -10,7 +10,7 @@ let
   src = nixpkgs.fetchgit {
     url = "https://github.com/openocd-org/openocd";
     rev = "de99836cf639b63dc357a34c13825669af841f17";
-    sha256 = "sha256-+51wBfDc086Z+GauDeehsrSiYGNHrI8mmyIONR47WYo=";
+    sha256 = "sha256-2HPia6XEbQJjGa7BMrgHD4+sLV2nNZVDs5WZXI3UU28=";
     fetchSubmodules = true;
     deepClone = true;
   };
